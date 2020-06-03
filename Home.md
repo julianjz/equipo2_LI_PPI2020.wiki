@@ -1,6 +1,8 @@
-Instant Buy
+# Instant Buy
 
 Resumen 
+
+## Autores
 
 Julian Jiménez
 Darwin Borja
