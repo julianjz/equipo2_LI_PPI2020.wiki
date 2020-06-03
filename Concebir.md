@@ -3,7 +3,9 @@
 
 # Título del proyecto
 ## Diagrama de Espina de Pescado
-![](https://www.google.com/search?q=espina+de+pescado+diagrama&oq=espina+de+pescado+diagrama+&aqs=chrome..69i57j0l3.4126j0j1&client=ms-android.americamovil-co&sourceid=chrome-mobile&ie=UTF-8#imgrc=9ezcjmPNN4h8JM)
+![](https://media-exp1.licdn.com/dms/image/C5612AQGvbX5dDwt2mw/article-cover_image-shrink_720_1280/0?e=1594857600&v=beta&t=KhXseuniErmT9_NNJbjPy5IgsRzEwYL1-viufEUvHTs)
+
+
 ## Declaración de la situación del problema
 Identificación de los interesados
 Visión del Producto
