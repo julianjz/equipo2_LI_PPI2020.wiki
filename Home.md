@@ -4,7 +4,7 @@ Resumen
 
 ## Autores
 
-Julian Jiménez
-Darwin Borja
-Manuela Sánchez
-Brayan Hernandez
+* Julian Jiménez
+* Darwin Borja
+* Manuela Sánchez
+* Brayan Hernandez
