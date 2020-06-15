@@ -13,8 +13,10 @@ El problema que nosotros vimos fue que a la hora de comprar en las tiendas de ba
 Dueños de las tiendas de barrio
 Clientes de las tiendas de barrio
 
-Visión del Producto
-Validación con al menos 5 usuarios.
+### Visión del Producto
+
+
+### Validación con al menos 5 usuarios.
 
 Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
 
