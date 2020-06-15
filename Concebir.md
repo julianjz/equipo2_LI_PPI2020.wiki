@@ -9,7 +9,10 @@
 ## Declaración de la situación del problema
 El problema que nosotros vimos fue que a la hora de comprar en las tiendas de barrio estas se llenaban de gente, lo cual hacia a los clientes de estas estar un largo rato esperando a ser atendidos
 
-Identificación de los interesados
+ ## Identificación de los interesados
+Dueños de las tiendas de barrio
+Clientes de las tiendas de barrio
+
 Visión del Producto
 Validación con al menos 5 usuarios.
 
