@@ -9,4 +9,4 @@ Con este proyecto buscamos que los clientes de las tiendas de barrio puedan hace
 * Darwin Borja
 * Julian Jiménez
 * Brayan Hernandez
-## Diagrama de Espina de pescado 
+ 
