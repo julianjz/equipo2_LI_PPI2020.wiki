@@ -10,9 +10,7 @@
 El problema que nosotros vimos fue que a la hora de comprar en las tiendas de barrio estas se llenaban de gente, lo cual hacia a los clientes de estas estar un largo rato esperando a ser atendidos
 
  ## Identificación de los interesados
-Dueños de las tiendas de barrio
-Clientes de las tiendas de barrio
-
+Dueños de las tiendas, clientes ( Mujeres en embarazo, personas discapacitadas, personas de avanzada edad, ETC..)
 ### Visión del Producto
 Queremos que Intant Buy sea la mejor página que se ha creado, encontraremos la solución a muchos problemas, tendrán facilidad, comodidad y seguridad a la hora de utilizar esta página, haremos  parte de este proyecto y buscaremos alternativas para satisfacer la necesidad  a los clientes de los barrios.
 
