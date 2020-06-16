@@ -3,7 +3,7 @@
 
 # InstanBuy
 ## Diagrama de Espina de Pescado
-![](https://media-exp1.licdn.com/dms/image/C5612AQGvbX5dDwt2mw/article-cover_image-shrink_720_1280/0?e=1594857600&v=beta&t=KhXseuniErmT9_NNJbjPy5IgsRzEwYL1-viufEUvHTs)
+
 
 
 ## Declaración de la situación del problema
