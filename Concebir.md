@@ -1,7 +1,7 @@
 1.   Concebir - (18/May – 26/Jun)
 # Declaración del problema e identificación de la solución:
 
-# InstanBuy
+# InstantBuy
 ## Diagrama de Espina de Pescado
 ![](https://1.bp.blogspot.com/-fh3CkxBkyXY/XugRwzh5TeI/AAAAAAAAGoU/XcIljAsf4-sf8HB1Y_yNkyIu-Y_Uxp9AQCLcBGAsYHQ/s1600/WhatsApp%2BImage%2B2020-06-15%2Bat%2B7.24.45%2BPM.jpeg)
 
