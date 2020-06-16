@@ -14,7 +14,7 @@ Dueños de las tiendas de barrio
 Clientes de las tiendas de barrio
 
 ### Visión del Producto
-Queremos que Intant Buy sea la mejor página que se ha creado y encontraremos la solución a muchos problemas, tendrán facilidad, comodidad y seguridad a la hora de utilizar esta página, haremos  parte de este proyecto y buscaremos alternativas para los clientes de los barrios.
+Queremos que Intant Buy sea la mejor página que se ha creado, encontraremos la solución a muchos problemas, tendrán facilidad, comodidad y seguridad a la hora de utilizar esta página, haremos  parte de este proyecto y buscaremos alternativas para satisfacer la necesidad  a los clientes de los barrios.
 
 ### Validación con al menos 5 usuarios.
 
