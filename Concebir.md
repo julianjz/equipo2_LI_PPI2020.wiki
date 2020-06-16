@@ -3,7 +3,7 @@
 
 # InstanBuy
 ## Diagrama de Espina de Pescado
-Imagen1.png espina.png
+https://drive.google.com/file/d/1Dyyx3fy-eWXmM1cNecq8Q9G72SJ_E_HI/view?usp=drivesdk
 
 
 
