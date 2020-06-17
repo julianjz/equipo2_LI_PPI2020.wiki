@@ -7,10 +7,11 @@
 
 
 ## Declaración de la situación del problema
-El problema que nosotros vimos fue que a la hora de comprar en las tiendas de barrio estas se llenaban de gente, lo cual hacia a los clientes de estas estar un largo rato esperando a ser atendidos
+El problema que nosotros vimos en las tiendas de barrio estas se llenan y a la hora de atender se demoran mucho,  hay muy pocos productos, no hay la suficiente comodidad por el espacio reducido. No sólo pensamos en la comodidad, consideramos que los señor@s mayores de edad o mujeres embarazadas no tienen el vigor  de soportar largas filas.
 
  ## Identificación de los interesados
-Dueños de las tiendas, clientes ( Mujeres en embarazo, personas discapacitadas, personas de avanzada edad, ETC..)
+*Dueños de las tiendas
+*Clientes ( Mujeres en embarazo, personas discapacitadas, personas de avanzada edad, ETC..)
 ### Visión del Producto
 Queremos que Intant Buy sea la mejor página que se ha creado, encontraremos la solución a muchos problemas, tendrán facilidad, comodidad y seguridad a la hora de utilizar esta página, haremos  parte de este proyecto y buscaremos alternativas para satisfacer la necesidad  a los clientes de los barrios.
 
