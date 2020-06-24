@@ -11,15 +11,10 @@ El problema que nosotros vimos en las tiendas de barrio estas se llenan y a la h
 
  ## Identificación de los interesados
 ### PERSONAS QUE USARAN EL SISTEMA 
-los clientes
-Administrador de la pagina 
-Vendedor
+los clientes,Administrador de la pagina y Vendedor
 ### PERSONAS INTERESADAS EN EL SISTEMA 
-Los clientes 
-Individuos que puedan afectar o ser afectados por las tiendas 
-### ENTIDADES
+Los clientes y Individuos que puedan afectar o ser afectados por las tiendas 
 
-*Clientes ( Mujeres en embarazo, personas discapacitadas, personas de avanzada edad, ETC..)
 ### Visión del Producto
 ![](https://1.bp.blogspot.com/-8vKjzd7bxHk/XvK4FL7o7QI/AAAAAAAAGvY/XEf5vC382Z43w_kyf9ZSmaDeQAgF6fJoACLcBGAsYHQ/s640/WhatsApp%2BImage%2B2020-06-23%2Bat%2B9.17.15%2BPM.jpeg)
 
