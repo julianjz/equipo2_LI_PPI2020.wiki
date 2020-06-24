@@ -13,7 +13,7 @@ El problema que nosotros vimos en las tiendas de barrio estas se llenan y a la h
 *Dueños de las tiendas
 *Clientes ( Mujeres en embarazo, personas discapacitadas, personas de avanzada edad, ETC..)
 ### Visión del Producto
-
+![](https://1.bp.blogspot.com/-5dJgphW07VM/XvK1xf3lmVI/AAAAAAAAGvA/WvRsv77b-GM5YVu5sz2q3kp5Qh-HwmFXgCLcBGAsYHQ/s1600/WhatsApp%2BImage%2B2020-06-23%2Bat%2B9.04.30%2BPM.jpeg)
 
 ### Validación con al menos 5 usuarios.
 /Pictures/media%20123.png
