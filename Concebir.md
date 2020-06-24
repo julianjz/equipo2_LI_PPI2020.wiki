@@ -13,9 +13,10 @@ El problema que nosotros vimos en las tiendas de barrio estas se llenan y a la h
 *Dueños de las tiendas
 *Clientes ( Mujeres en embarazo, personas discapacitadas, personas de avanzada edad, ETC..)
 ### Visión del Producto
-Queremos que Intant Buy sea la mejor página que se ha creado, encontraremos la solución a muchos problemas, tendrán facilidad, comodidad y seguridad a la hora de utilizar esta página, haremos  parte de este proyecto y buscaremos alternativas para satisfacer la necesidad  a los clientes de los barrios.
+
 
 ### Validación con al menos 5 usuarios.
+/Pictures/media%20123.png
 
 Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
 
