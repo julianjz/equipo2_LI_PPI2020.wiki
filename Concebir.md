@@ -15,6 +15,6 @@ El problema que nosotros vimos en las tiendas de barrio, estas se llenan y a la 
 
 
 ### Visión del Producto
-![](https://1.bp.blogspot.com/-8vKjzd7bxHk/XvK4FL7o7QI/AAAAAAAAGvY/XEf5vC382Z43w_kyf9ZSmaDeQAgF6fJoACLcBGAsYHQ/s640/WhatsApp%2BImage%2B2020-06-23%2Bat%2B9.17.15%2BPM.jpeg)
+![](https://1.bp.blogspot.com/-qhe_BNDIpD8/XvvBWexZJiI/AAAAAAAAG1I/4w31CZOnr-k_LHpmbB0ADMlySZK00P-RwCLcBGAsYHQ/s640/visison.jpg)
 
 ### Validación con al menos 5 usuarios.
