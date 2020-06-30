@@ -11,6 +11,7 @@ El problema que nosotros vimos en las tiendas de barrio, estas se llenan y a la 
 
  ## Identificación de los interesados
 ![](https://1.bp.blogspot.com/-PWiqTJRTf0c/Xvu9LgiTkRI/AAAAAAAAG0s/NW8-r9yjej8mCgeajSIAceexeW-Dr8bWQCLcBGAsYHQ/s640/yisustorres.jpg)
+![](https://1.bp.blogspot.com/-SK4gwnWMhqM/Xvu9LuJHjyI/AAAAAAAAG0w/OrjOx2Kj0wEMNJmIDdk_8NSAfTq3wG0fwCLcBGAsYHQ/s640/mathis.jpg)
 
 
 ### Visión del Producto
