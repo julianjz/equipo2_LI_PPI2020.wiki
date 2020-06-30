@@ -19,10 +19,3 @@ Los clientes y Individuos que puedan afectar o ser afectados por las tiendas
 ![](https://1.bp.blogspot.com/-8vKjzd7bxHk/XvK4FL7o7QI/AAAAAAAAGvY/XEf5vC382Z43w_kyf9ZSmaDeQAgF6fJoACLcBGAsYHQ/s640/WhatsApp%2BImage%2B2020-06-23%2Bat%2B9.17.15%2BPM.jpeg)
 
 ### Validación con al menos 5 usuarios.
-/Pictures/media%20123.png
-
-Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
-
-Informe: Declaración del problema e identificación de la solución - Tablero Scrum
-
-Módulos Responsables:  IR
