@@ -7,7 +7,7 @@
 
 
 ## Declaración de la situación del problema
-El problema que nosotros vimos en las tiendas de barrio estas se llenan y a la hora de atender se demoran mucho,  hay muy pocos productos, no hay la suficiente comodidad por el espacio reducido. No sólo pensamos en la comodidad, consideramos que los señor@s mayores de edad o mujeres embarazadas no tienen el vigor  de soportar largas filas.
+El problema que nosotros vimos en las tiendas de barrio, estas se llenan y a la hora de atender se demoran mucho,  hay muy pocos productos, no hay la suficiente comodidad por el espacio reducido. No sólo pensamos en la comodidad, consideramos que los señor@s mayores de edad o mujeres embarazadas no tienen el vigor  de soportar largas filas.
 
  ## Identificación de los interesados
 ### PERSONAS QUE USARAN EL SISTEMA 
