@@ -3,7 +3,7 @@
 
 # Instant Buy
 ## Diagrama de Espina de Pescado
-![](https://1.bp.blogspot.com/-LUKTSFhntbs/XvvAcArOnMI/AAAAAAAAG1A/8-zKNHM2i4kokTqctIaIP1J9XauqRkq1QCLcBGAsYHQ/s640/pescao.jpg)
+![](https://1.bp.blogspot.com/-D3nCb1luuq4/XvzOSpdz2vI/AAAAAAAAG9o/BWqi3yULSkMremn-Gd_dPhyVndh8LG4jwCLcBGAsYHQ/s640/pescaito.jpg)
 
 
 ## Declaración de la situación del problema
