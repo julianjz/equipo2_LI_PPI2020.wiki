@@ -19,3 +19,5 @@ El problema que nosotros vimos en las tiendas de barrio, estas se llenan y a la 
 
 ### Validación con al menos 5 usuarios.
 ![](https://1.bp.blogspot.com/-lsKOARIX0Rs/XvyhGeKDI0I/AAAAAAAAG8M/7AadVPdgDFgVo0jJ9zyKbUzd04O6YoRwACLcBGAsYHQ/s1600/validacion.PNG)
+
+
