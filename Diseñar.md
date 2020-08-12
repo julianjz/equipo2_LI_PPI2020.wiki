@@ -2,5 +2,8 @@
 [Instant Buy](https://marvelapp.com/prototype/efc127e)
 
 # Historias de usuario y Criterios de Aceptación
-[https://drive.google.com/file/d/1-ar6XI_BpqWKkJbuK6CTmiWEqnjRgXdJ/view?usp=sharing](https://drive.google.com/file/d/1-ar6XI_BpqWKkJbuK6CTmiWEqnjRgXdJ/view?usp=sharing)
-[https://app.lucidchart.com/invitations/accept/45f91873-2799-453f-a347-8f6af84e7642](https://app.lucidchart.com/invitations/accept/45f91873-2799-453f-a347-8f6af84e7642)
+![](https://1.bp.blogspot.com/-Bojx5lhb-D0/XzQij3ldq7I/AAAAAAAAIXQ/ciwa774GGv0oC_8vMDci1udCHxa1NsExwCLcBGAsYHQ/s1089/criterio1.PNG)
+![](https://1.bp.blogspot.com/-f_BU2wWaj_g/XzQijwMzKeI/AAAAAAAAIXM/5YXrnMivnGwsmxTCt0zE3F29EHB0SU_7wCLcBGAsYHQ/s1093/criterio2.PNG)
+![](https://1.bp.blogspot.com/-ntQCjCetBj0/XzQij5l63jI/AAAAAAAAIXI/qaoAj5xkZI4MjsQrb6IV_v7stMPYn2KrACLcBGAsYHQ/s1098/criterio3.PNG)
+
+![](https://1.bp.blogspot.com/-obndz_rLokc/XzQikfKjxBI/AAAAAAAAIXU/zqsfQgDdRBQ5KfHhPti0KLXqhRQ2-OrxQCLcBGAsYHQ/s1280/mapa.jpg)
