@@ -1,5 +1,5 @@
 # Prototipo de baja fidelidad
-[Instant Buy](https://marvelapp.com/prototype/efc127e)
+[Instant Buy](https://marvelapp.com/prototype/8ji5b3f)
 
 # Historias de usuario y Criterios de Aceptación
 ![](https://1.bp.blogspot.com/-Bojx5lhb-D0/XzQij3ldq7I/AAAAAAAAIXQ/ciwa774GGv0oC_8vMDci1udCHxa1NsExwCLcBGAsYHQ/s1089/criterio1.PNG)
