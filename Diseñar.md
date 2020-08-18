@@ -1,4 +1,4 @@
-# Prototipo de baja fidelidad
+# Prototipo de alta fidelidad
 [Instant Buy](https://marvelapp.com/prototype/8ji5b3f)
 
 # Historias de usuario y Criterios de Aceptación
