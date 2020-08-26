@@ -8,6 +8,6 @@
 # Mapa de historias de usuario
 ![](https://1.bp.blogspot.com/-obndz_rLokc/XzQikfKjxBI/AAAAAAAAIXU/zqsfQgDdRBQ5KfHhPti0KLXqhRQ2-OrxQCLcBGAsYHQ/s1280/mapa.jpg)
 # Flujo de tareas
-![](https://1.bp.blogspot.com/-jNeaKcpy8XA/XzQ5X5QdfPI/AAAAAAAAIX8/6Btp2ld7Kzs2L3r55GYLxKzoWHRxJF-uQCLcBGAsYHQ/s698/Captura.PNG)
+![](https://1.bp.blogspot.com/-LEceais8sws/X0ab_4FIKCI/AAAAAAAAI4w/cxYp5UmDruIuL4ILnIaeJT8fIneFYAz5wCLcBGAsYHQ/s1063/mapa2.jpg)
 # OOUX
 ![](https://1.bp.blogspot.com/--CJV5ihRDV8/XzQ3d6IP4cI/AAAAAAAAIXo/4SXofyRwbtAkAODW6WE6kCtzM1aXCPdzgCLcBGAsYHQ/s1280/IMG-20200812-WA0008.jpg)
