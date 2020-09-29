@@ -11,3 +11,8 @@
 ![](https://1.bp.blogspot.com/-LEceais8sws/X0ab_4FIKCI/AAAAAAAAI4w/cxYp5UmDruIuL4ILnIaeJT8fIneFYAz5wCLcBGAsYHQ/s1063/mapa2.jpg)
 # OOUX
 ![](https://1.bp.blogspot.com/--CJV5ihRDV8/XzQ3d6IP4cI/AAAAAAAAIXo/4SXofyRwbtAkAODW6WE6kCtzM1aXCPdzgCLcBGAsYHQ/s1280/IMG-20200812-WA0008.jpg)
+
+### Diagrama de entidad
+![](https://1.bp.blogspot.com/-pEd1d03Zcx4/X3PDYMpjOWI/AAAAAAAAKZ4/gs1K861paqchkTDI0WSYn6lENvm-kVnbwCLcBGAsYHQ/s943/imagen1.jpg)
+### Modelo relacional
+![](https://1.bp.blogspot.com/-pBCLtMipdEA/X3PDYPm1O-I/AAAAAAAAKZ8/EGRRU9eGdFk9sdeKudDdVd5Nbhob1AneQCLcBGAsYHQ/s788/imagen2.jpg)
