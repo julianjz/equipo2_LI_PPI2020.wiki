@@ -1,6 +1,6 @@
 # Prototipo de alta fidelidad
 ## [InstantBuy](https://marvelapp.com/prototype/8ji5b3f)
-[InstantBuy code](https://4csbs.csb.app/Inicio)
+## [InstantBuy code](https://4csbs.csb.app/Inicio)
 # Historias de usuario y Criterios de Aceptación
 ![](https://1.bp.blogspot.com/-Bojx5lhb-D0/XzQij3ldq7I/AAAAAAAAIXQ/ciwa774GGv0oC_8vMDci1udCHxa1NsExwCLcBGAsYHQ/s1089/criterio1.PNG)
 ![](https://1.bp.blogspot.com/-f_BU2wWaj_g/XzQijwMzKeI/AAAAAAAAIXM/5YXrnMivnGwsmxTCt0zE3F29EHB0SU_7wCLcBGAsYHQ/s1093/criterio2.PNG)
